@@ -79,7 +79,17 @@ Each game started by these scripts gets its own save folder, so your real save i
 | `python env.py` | Random actions, with the observation drawn in the terminal |
 
 Settings such as the number of games (`N_ENVS`) and the checkpoint backup folder (`BACKUP`) are at the top of
-[train.py](train.py). Trained models are not part of the repository.
+[train.py](train.py).
+
+## Trained model
+
+The final model (69.7 million steps) and its normalizer are in [models](models). Both files are needed:
+
+```powershell
+python watch.py models\ppo2_downwell_69722519_steps.zip
+```
+
+These files are loaded with Python's pickle, which can run code, so only load model files from a source you trust.
 
 ## Reverse engineering
 
