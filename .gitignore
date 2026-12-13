@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# training output (the models are large, attach them to a release instead)
+checkpoints/
+tensorboard/
+*.zip
+*.pkl
+*.log
+stop
+heartbeat
+
+# written while the games run
+downwell_instances/
+watch_instances/
+views/
+
+# never commit anything that belongs to the game
+*.exe
+data.win
+
+# local scripts
+script.ps1
